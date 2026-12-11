@@ -72,12 +72,24 @@ Qwen is Alibaba's large language model family, including Qwen3-Max, Qwen3.5-Plus
 
 Everything profiled for Qwen is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/qwen/](https://apis.io/providers/qwen/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (16)
 
 - [DashScope (Alibaba Cloud Model Studio) API](https://apis.io/apis/qwen/dashscope/) — Native Alibaba Cloud Model Studio API serving the Qwen model family. Provides chat completions, multimodal vision, embeddings, audio (TTS/ASR), image…
 - [Qwen Embeddings API](https://apis.io/apis/qwen/qwen-embeddings-api/) — The Embeddings API from Qwen — 1 operation(s) for embeddings.
 - [Qwen Models API](https://apis.io/apis/qwen/qwen-models-api/) — The Models API from Qwen — 1 operation(s) for models.
-- [Qwen Chat Completions API](https://apis.io/apis/qwen/qwen-chat-completions-api/) — The Chat Completions API from Qwen — 1 operation(s) for chat completions.
+- [Qwen Compatible Mode API](https://apis.io/apis/qwen/qwen-compatible-mode-api/) — The Compatible Mode API from Qwen, for compatible mode.
+- [Qwen Entitlement API](https://apis.io/apis/qwen/qwen-entitlement-api/) — The Entitlement API from Qwen, for entitlement.
+- [Qwen Health API](https://apis.io/apis/qwen/qwen-health-api/) — The Health API from Qwen, for health.
+- [Qwen MCP API](https://apis.io/apis/qwen/qwen-mcp-api/) — The Mcp API from Qwen, for mcp.
+- [Qwen Oss API](https://apis.io/apis/qwen/qwen-oss-api/) — The Oss API from Qwen, for oss.
+- [Qwen Plugin Auth API](https://apis.io/apis/qwen/qwen-plugin-auth-api/) — The Plugin Auth API from Qwen, for plugin auth.
+- [Qwen Plugin Hub API](https://apis.io/apis/qwen/qwen-plugin-hub-api/) — The Plugin Hub API from Qwen, for plugin hub.
+- [Qwen Plugin Mcp API](https://apis.io/apis/qwen/qwen-plugin-mcp-api/) — The Plugin Mcp API from Qwen, for plugin mcp.
+- [Qwen Protocol API](https://apis.io/apis/qwen/qwen-protocol-api/) — The Protocol API from Qwen, for protocol.
+- [Qwen Services API](https://apis.io/apis/qwen/qwen-services-api/) — The Services API from Qwen, for services.
+- [Qwen Status.taobao API](https://apis.io/apis/qwen/qwen-status-taobao-api/) — The Status.taobao API from Qwen, for status.taobao.
+- [Qwen Tasks API](https://apis.io/apis/qwen/qwen-tasks-api/) — The Tasks API from Qwen, for tasks.
+- [Qwen Chat Completions API](https://apis.io/apis/qwen/qwen-chat-completions-api/) — The Chat Completions API from Qwen, for chat completions.
 
 ### Published properties
 
@@ -89,6 +101,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Qwen Agentic Access](https://apis.io/agentic-access/qwen/qwen-agentic-access/)
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Qwen Context](https://apis.io/jsonld/qwen/qwen-context/)
+
 #### Collections (4)
 
 Postman and Open Collection request collections.
@@ -97,6 +115,20 @@ Postman and Open Collection request collections.
 - [Qwen via Alibaba Cloud Model Studio (DashScope) Chat API](https://apis.io/collections/qwen/open-qwen-chat-api/)
 - [Qwen via Alibaba Cloud Model Studio (DashScope) Chat Embeddings API](https://apis.io/collections/qwen/open-qwen-embeddings-api/)
 - [Qwen via Alibaba Cloud Model Studio (DashScope) Chat Models API](https://apis.io/collections/qwen/open-qwen-models-api/)
+
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Qwen Chat Completions Api Phrasing Overlay](https://apis.io/overlays/qwen/qwen-chat-completions-api-phrasing-overlay/)
+- [Qwen Embeddings Api Phrasing Overlay](https://apis.io/overlays/qwen/qwen-embeddings-api-phrasing-overlay/)
+- [Qwen Models Api Phrasing Overlay](https://apis.io/overlays/qwen/qwen-models-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Qwen API Rules](https://apis.io/rules/qwen/qwen-rules/)
 
 #### Security (2)
 
@@ -133,18 +165,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 44.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Contract quality | 50.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 31.6 |
+| Access clarity | 25.5 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 17.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,8 +199,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — AI & Biometrics
+**Regulatory alignment 5.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/qwen/](https://apis.io/providers/qwen/).
 
