@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Qwen is Alibaba's large language model family, including Qwen3-Max, Qwen3.5-Plus, Qwen3.5-Flash, Qwen3-VL (vision), Qwen-Coder, Qwen-Audio, and Qwen open-source weights. APIs are exposed via Alibaba Cloud Model Studio (DashScope) with per-token pricing across multiple regions. The qwen.ai consumer site fronts the chat product.
+Qwen is Alibaba's large language model family, offering a range of powerful AI models such as Qwen3-Max, Qwen3.5-Plus, Qwen3.5-Flash, Qwen3-VL for vision, Qwen-Coder for code generation, and Qwen-Audio for speech tasks. These models are available through Alibaba Cloud Model Studio (DashScope) with flexible per‑token pricing across global regions. The qwen.ai consumer portal provides an interactive chat experience, while developers can integrate the models via RESTful APIs for chat completions, multimodal vision, embeddings, audio synthesis, image and video generation, function calling, and tool use. Documentation, pricing details, and SDKs are hosted on Alibaba Cloud and the official Qwen website.
 
 **Areas:** Artificial Intelligence · LLM · Inference · Open Source · Alibaba · Multi-Modal · Foundation Models
 
@@ -76,7 +76,6 @@ Everything profiled for Qwen is published on APIs.io rather than in this reposit
 
 - [DashScope (Alibaba Cloud Model Studio) API](https://apis.io/apis/qwen/dashscope/) — Native Alibaba Cloud Model Studio API serving the Qwen model family. Provides chat completions, multimodal vision, embeddings, audio (TTS/ASR), image…
 - [Qwen Embeddings API](https://apis.io/apis/qwen/qwen-embeddings-api/) — The Embeddings API from Qwen — 1 operation(s) for embeddings.
-- [Qwen Models API](https://apis.io/apis/qwen/qwen-models-api/) — The Models API from Qwen — 1 operation(s) for models.
 - [Qwen Compatible Mode API](https://apis.io/apis/qwen/qwen-compatible-mode-api/) — The Compatible Mode API from Qwen, for compatible mode.
 - [Qwen Entitlement API](https://apis.io/apis/qwen/qwen-entitlement-api/) — The Entitlement API from Qwen, for entitlement.
 - [Qwen Health API](https://apis.io/apis/qwen/qwen-health-api/) — The Health API from Qwen, for health.
@@ -90,6 +89,7 @@ Everything profiled for Qwen is published on APIs.io rather than in this reposit
 - [Qwen Status.taobao API](https://apis.io/apis/qwen/qwen-status-taobao-api/) — The Status.taobao API from Qwen, for status.taobao.
 - [Qwen Tasks API](https://apis.io/apis/qwen/qwen-tasks-api/) — The Tasks API from Qwen, for tasks.
 - [Qwen Chat Completions API](https://apis.io/apis/qwen/qwen-chat-completions-api/) — The Chat Completions API from Qwen, for chat completions.
+- [Qwen Models API](https://apis.io/apis/qwen/qwen-models-api/) — The Models API from Qwen, for models.
 
 ### Published properties
 
